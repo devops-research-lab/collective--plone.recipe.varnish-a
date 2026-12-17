@@ -1,10 +1,18 @@
 Changelog
 =========
 
-6.0.13 (unreleased)
+6.0.14 (unreleased)
 -------------------
 
-- Add `cookie-pass-not-exclude` config [mamico]
+- Nothing changed yet.
+
+
+6.0.13 (2024-04-22)
+-------------------
+
+- Add ``cookie-pass-not-exclude`` config.
+  The default value has ``++resource++zmi``, which is needed for Zope 5.9+ (Plone 6.0.10+).
+  [mamico]
 
 - Use Varnish 6.0.13 LTS [mamico]
 
